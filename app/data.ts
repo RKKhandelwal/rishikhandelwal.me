@@ -63,7 +63,7 @@ export const timeline: TimelineItem[] = [
   },
   {
     "slug": "courtbook",
-    "callout": "Pending publication in the Los Altos town Crier.",
+    "callout": "Announced by the City of Los Altos in an official press release (Dec. 18, 2026); story pending in the Los Altos Town Crier.",
     "date": "GRADES 10–11",
     "period": "Technology & Community",
     "title": "CourtBook, LLC",
@@ -83,7 +83,14 @@ export const timeline: TimelineItem[] = [
         "Built a computer-vision platform and weatherproof camera for real-time court tracking",
         "Piloting with six cities on court usage data services",
         "Awarded a contract with the Los Altos Recreation Department, pending publication in the Los Altos town Crier",
-        "Designed the proposed service around occupancy data and numerical analysis, with no stored video"
+        "Designed the proposed service around occupancy data and numerical analysis, with no stored video",
+        "Live at McKenzie Park and Montclaire Park, with city-funded equipment and one year of data services"
+    ],
+    "link": "https://www.losaltosca.gov/m/newsflash/home/detail/42",
+    "linkLabel": "READ THE CITY OF LOS ALTOS PRESS RELEASE",
+    "sources": [
+      { label: "City of Los Altos — Press Release: Los Altos Partners with Local High School Student to Bring CourtBook (Dec. 18, 2026)", url: "https://www.losaltosca.gov/m/newsflash/home/detail/42" },
+      { label: "City of Los Altos — Pickleball courts, live CourtBook camera", url: "https://www.losaltosca.gov/Pickleball" },
     ]
 },
   {
