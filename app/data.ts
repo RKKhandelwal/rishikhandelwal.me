@@ -91,6 +91,7 @@ export const timeline: TimelineItem[] = [
     "sources": [
       { label: "City of Los Altos — Press Release: Los Altos Partners with Local High School Student to Bring CourtBook (Dec. 18, 2026)", url: "https://www.losaltosca.gov/m/newsflash/home/detail/42" },
       { label: "City of Los Altos — Pickleball courts, live CourtBook camera", url: "https://www.losaltosca.gov/Pickleball" },
+      { label: "East Bay Times — High school student launches pickleball platform for Los Altos (Dec. 30, 2026)", url: "https://www.eastbaytimes.com/2026/12/30/high-school-student-launches-pickleball-platform-for-los-altos/" },
     ]
 },
   {
